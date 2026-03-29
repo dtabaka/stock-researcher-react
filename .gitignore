@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# environment variables
+.env
+.env.*
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+
+# editor folders (optional)
+.vscode/
+.idea/
+
+# test coverage
+coverage/
